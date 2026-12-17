@@ -2,17 +2,24 @@
 
 > **"The efficiency of one, the talent of three. Why look elsewhere?"**
 
-I'm **Meer Sagor**, an experienced front-end engineer with **4+ years** in **JavaScript** development, specializing in **Vue.js**, **React.js**, **Nuxt.js**, and **Next.js**. I build high-performance web applications with a strong focus on UX design and user psychology.
+I'm **Meer Sagor**, a Full-Stack Software Engineer from Bogura, Bangladesh, with **5+ years** of experience building SaaS, e-commerce and developer-tool products with **TypeScript**, **Vue.js / Nuxt.js**, **React / Next.js** and **Astro**, backed by **Node.js, NestJS and Python (FastAPI)**.
 
-I enjoy the challenge of transforming complex design concepts into functional web applications and working collaboratively with other developers and designers.
+**Available now for remote roles.** Portfolio: [meersagor.com](https://meersagor.com) · [LinkedIn](https://www.linkedin.com/in/meer-sagor/) · [meersagor.contact@gmail.com](mailto:meersagor.contact@gmail.com)
+
+### Open source I maintain
+
+- [**adorntry**](https://github.com/meer-sagor/adorntry) - Apache-2.0 on-device AR try-on engine (MediaPipe in a Web Worker, Three.js on OffscreenCanvas, plugin API) with a Shopify app, SDK and FastAPI backend. Demo: [adorntry.dev](https://adorntry.dev)
+- [**wavesurfer-vue**](https://github.com/meer-sagor/wavesurfer-vue) - Vue 3 component for wavesurfer.js, with a docs site
+- [**sheets-orm**](https://github.com/meer-sagor/sheets-orm) and [**generate-form-data**](https://github.com/meer-sagor/generate-form-data) - TypeScript npm packages under `@meersagor`
 
 ## 🚀 Working Experience
 
 | Position                  | Company           | Duration       |
 | ------------------------- | ----------------- | -------------- |
-| **Software Engineer**     | Events In Minutes | 2025 - Present |
+| **Software Engineer**     | Events In Minutes | 2025 - Nov 2026 |
 | **Software Engineer L-1** | Jouleslabs        | 2024 - 2025    |
 | **Front-End Developer**   | Jouleslabs        | 2022 - 2024    |
+| **Frontend Engineer** (part-time) | Hishabee  | 2023           |
 | **Web Developer**         | Fiverr            | 2020 - 2021    |
 
 ## 🛠️ Technology Stack
@@ -53,14 +60,14 @@ I enjoy the challenge of transforming complex design concepts into functional we
 
 ## 💼 Featured Projects
 
-### 1. **ReviewX** - WordPress Review Management Plugin
+### 1. **ReviewX / ReviewXpo** - Review Management Platform and WordPress Plugin
 
 - **Live Demo**: [reviewx.io](https://reviewx.io)
 - **Technology Stack**: Vue.js, VueUse, TypeScript, Vue-Query, Pinia, Alpine.js, Twig, Tailwind CSS, Shell Script, Docker
 - **Features**:
   - Cloud-based WordPress plugin for streamlined review management
   - Implemented Monorepo architecture for efficient code management
-  - Global payment methods integration (Stripe and PayPal)
+  - Worked on the ReviewXpo web app and the WordPress plugin front end, including theme and page-builder research
 
 ### 2. **Crowdfundly for Creators** - SaaS Platform
 
